@@ -182,6 +182,8 @@
       "summary": { "en": "Adds 19 search APIs to Magpie: AnySearch, Bocha, Jina, Kagi, Keenable, Linkup, Metaso, Moonshot, Moonshot CN, Ollama, Parallel, Perplexity, Querit, SerpApi, Serper, StepFun, TinyFish, Z.ai, Zhipu. 4 support keyless access; 15 require keys.", "zh": "为 Magpie 网页搜索增加 19 家搜索源：AnySearch、Bocha、Jina、Kagi、Keenable、Linkup、Metaso、Moonshot、Moonshot CN、Ollama、Parallel、Perplexity、Querit、SerpApi、Serper、StepFun、TinyFish、Z.ai 和智谱。4 家支持免 Key，其余 15 家需要 API Key。" } },
     { "package": "magpie-search-mix", "name": "magpie-search-mix", "kind": "tools", "community": true,
       "summary": { "en": "Mixes two search APIs for the AI: more accurate than one. Try DeepSeek + Tavily or You.com.", "zh": "混合搜索：同时问两家搜索 API，比只用一家更准。如 DeepSeek 搭配 Tavily 或 You.com。" } },
+    { "package": "magpie-bohrium-work", "name": "玻尔桌面", "providers": ["bohrium-work"], "community": true,
+      "summary": { "en": "Bohrium Science Space as a model provider: drives the installed desktop app through Orca Computer Use, sends the task and reads the reply. macOS only.", "zh": "把玻尔科学空间作为模型供应商：通过 Orca Computer Use 操作已安装的桌面应用，自动发送任务并读取回复。仅 macOS。" } },
     { "package": "magpie-comfyui-link", "name": "ComfyUI", "kind": "tools", "community": true,
       "summary": { "en": "A bridge between Magpie agents and locally hosted ComfyUI models, exposing native workflows, model resources and generated images through Magpie's tools MCP endpoint.", "zh": "连接 Magpie Agent 与本地 ComfyUI 模型的桥接层，通过 Magpie 工具 MCP 入口提供原生工作流、模型资源和生成图片。" } },
     { "package": "@magpie-community/tools-specstream", "name": "SpecStream", "kind": "tools", "community": true,
